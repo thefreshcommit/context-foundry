@@ -7,8 +7,7 @@ import type {
   GenerateResponse,
   LLMProvider,
 } from "@context-foundry/ai-core";
-import { OpenAIProviderConfig } from "../index.js";
-
+import type { OpenAIProviderConfig } from "./openai.config.js";
 export class OpenAILLMProvider implements LLMProvider {
   readonly providerName = "openai";
   private readonly client: OpenAI;

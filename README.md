@@ -21,3 +21,28 @@ LLM_PROVIDER=groq
 GROQ_API_KEY=your_groq_api_key
 GROQ_CHAT_MODEL=openai/gpt-oss-20b
 
+
+## Automated Provider Testing
+
+The AI providers package uses Vitest for automated testing.
+
+### Groq LLM Provider
+
+The following scenarios are covered:
+
+- Successful chat completion.
+- Response model and token usage mapping.
+- Empty completion error handling.
+- Streaming response chunks.
+- Streaming completion signal.
+- Empty streaming chunk handling.
+
+All provider tests use mocked SDK responses.
+No external API calls or API credits are required.
+
+### Test Commands
+
+Run all provider tests:
+
+```bash
+pnpm --filter @context-foundry/ai-providers test

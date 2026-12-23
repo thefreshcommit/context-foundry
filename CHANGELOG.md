@@ -15,3 +15,15 @@ Add this entry at the top, below the title:
 
 ### Notes
 - Automated provider tests and streaming verification are pending.
+
+
+**2. Update `CHANGELOG.md`**
+
+Under the existing `[Unreleased]` section, add:
+
+```markdown
+### Testing
+- Added Vitest to the AI providers package.
+- Added four automated tests for Groq LLM generation and streaming.
+- Verified response mapping, token usage, empty completions, and streaming behavior.
+
