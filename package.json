@@ -1,0 +1,24 @@
+{
+  "name": "context-foundry",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A modular, multi-provider RAG platform by TheFreshCommit",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "dev:api": "pnpm --filter @context-foundry/api dev",
+    "dev:worker": "pnpm --filter @context-foundry/worker dev",
+    "dev:web": "pnpm --filter @context-foundry/web dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "dotenv": "^18.0.10",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vitest": "^4.0.0"
+  }
+}
